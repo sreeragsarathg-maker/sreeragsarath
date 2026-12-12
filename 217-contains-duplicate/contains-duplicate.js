@@ -3,6 +3,11 @@
  * @return {boolean}
  */
 var containsDuplicate = function(nums) {
- return new Set(nums).size !== nums.length;
- 
+    let unique = new Set(nums);
+
+    if (unique.size !== nums.length) {
+        return true;
+    } else {
+        return false;
+    }
 };
